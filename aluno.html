@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página do Aluno - Projeto Conectando</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html"><img src="images/logo.png" alt="Logo do Projeto"></a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="psicologo.html">Psicólogo</a></li>
+                    <li><a href="aluno.html">Aluno</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-intro">
+            <h2>Olá! Estamos aqui para te ajudar.</h2>
+            <p>Às vezes, todos nós precisamos de um ombro amigo para conversar. Nossa plataforma te conecta com psicólogos voluntários que estão prontos para te ouvir e oferecer o suporte que você precisa.</p>
+        </section>
+
+        <section class="form-section">
+            <h3>Solicite Ajuda</h3>
+            <p>Preencha o formulário abaixo e em breve um psicólogo entrará em contato com você.</p>
+            <form id="aluno-form">
+                <label for="nome-aluno">Nome:</label>
+                <input type="text" id="nome-aluno" name="nome" required>
+
+                <label for="escola">Escola:</label>
+                <input type="text" id="escola" name="escola" required>
+
+                <label for="escola">RA:</label>
+                <input type="text" id="escola" name="escola" required>
+
+                <label for="email-aluno">E-mail:</label>
+                <input type="email" id="email-aluno" name="email" required>
+
+                <label for="telefone-aluno">Telefone:</label>
+                <input type="tel" id="telefone-aluno" name="telefone" required>
+
+                <label for="motivo">Motivo da solicitação:</label>
+                <textarea id="motivo" name="motivo" rows="5" required></textarea>
+
+                <button type="submit" class="button primary">Enviar Solicitação</button>
+            </form>
+            <p id="aluno-message"></p>
+        </section>
+
+        <section class="resources">
+            <h3>Materiais Educativos</h3>
+            <div class="resource-grid">
+                <div class="resource-item">
+                    <h4>Artigo sobre Ansiedade</h4>
+                    <p>Dicas e informações para lidar com a ansiedade no dia a dia.</p>
+                    <a href="#" class="button secondary" onclick="alert('PDF de exemplo. Funcionalidade em desenvolvimento.')">Baixar PDF</a>
+                </div>
+                <div class="resource-item">
+                    <h4>Vídeo: Como Manter a Mente Saudável</h4>
+                    <p>Assista a este vídeo para aprender práticas de bem-estar mental.</p>
+                    <a href="#" class="button secondary" onclick="alert('Vídeo de exemplo. Funcionalidade em desenvolvimento.')">Assistir</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="login-placeholder">
+            <h3>Área Restrita</h3>
+            <button class="button secondary" onclick="alert('Funcionalidade de login em desenvolvimento.')">Já sou cadastrado</button>
+            <p>Conteúdo da área restrita do aluno (histórico, materiais extras, etc.) aparecerá aqui após o login.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Projeto Conectando. Todos os direitos reservados.</p>
+            <div class="footer-links">
+                <a href="#">Contato</a> | <a href="#">Parceiros</a> | <a href="#">Redes Sociais</a>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
